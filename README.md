@@ -11,7 +11,7 @@ that make AI agents work reliably.
 - Adding AWS-backed features and an AI assistant to **SourceDev**
 
 ### 💼 Experience
-**Full-Stack Developer Intern** @ Şirket Adı · 2026 – Present
+**Full-Stack Developer Intern** @ FirmaCV · 2026 – Present
 - Built an AI chatbot on **Amazon Bedrock** with a custom agent harness and tool-calling agentic loop
 - Developed and maintained services on AWS (EC2, Lightsail, Lambda)
 - Built event-driven workflows with SQS and SNS, sending transactional emails via SES
